@@ -17,25 +17,35 @@ public class Token {
     public int getColumn() { return column; }
 
     public enum TokenType {
-        IF, ELIF, ELSE,
-        SWITCH, CASE, DEFAULT, BREAK,
-        WHILE, DO, FOR, IN,
-
-        IDENTIFIER, INTEGER, FLOAT, STRING, BOOLEAN,
-
-        PLUS, MINUS, MULTIPLY, DIVIDE, MODULO,
-        ASSIGN, PLUS_ASSIGN, MINUS_ASSIGN,
-
-        EQUAL, NOT_EQUAL,
-        LESS, GREATER, LESS_EQUAL, GREATER_EQUAL,
-
+        // Contrôle
+        IF, ELIF, ELSE, SWITCH, CASE, DEFAULT, BREAK, WHILE, DO, FOR, IN,
+        DEF, CLASS, RETURN, CONTINUE, PASS,
+        
+        // Logique
         AND, OR, NOT,
-
-        LPAREN, RPAREN,
-        LBRACE, RBRACE,
-        LBRACKET, RBRACKET,
-        COMMA, COLON, SEMICOLON, DOT,
-
-        NEWLINE, COMMENT, ERROR, EOF
+        
+        // Littéraux
+        BOOLEAN, INTEGER, FLOAT, STRING, IDENTIFIER,
+        
+        // Comparaison
+        EQUAL, NOT_EQUAL, LESS, GREATER, LESS_EQUAL, GREATER_EQUAL,
+        
+        // Affectation
+        ASSIGN, PLUS_ASSIGN, MINUS_ASSIGN,
+        
+        // Incrémentation/Décrémentation
+        INCREMENT, DECREMENT,
+        
+        // Arithmétique
+        PLUS, MINUS, MULTIPLY, DIVIDE, MODULO,
+        
+        // Délimiteurs
+        LPAREN, RPAREN, LBRACE, RBRACE, LBRACKET, RBRACKET, COMMA, COLON, SEMICOLON, DOT,
+        
+        // Spéciaux
+        NEWLINE, COMMENT, ERROR, EOF,
+        
+        // Personnalisés
+        RANGE, HEDJERES, Tesnim
     }
 }
